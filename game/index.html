@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lighthouse Keeper — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0e0a06; }
+  body { font-family: Georgia, "DejaVu Serif", serif; color: #f2e8d0; }
+  main { width: 1280px; margin: 0 auto; }
+  canvas { display: block; width: 1280px; height: 480px; }
+  p.help { margin: 10px 18px 0; font-size: 14px; line-height: 1.6; color: #c9b896; }
+  p.help b { color: #e8b45c; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="480"></canvas>
+  <p class="help"><b>The Lighthouse Keeper.</b> Bram has kept the light on Gull Rock
+  for forty years — and tonight it is dark. Click the hotspots to look closer,
+  pick objects from your pack and use them where they belong: unlock the
+  sea-chest, oil the great lamp, and light it before the ships come in.
+  Keyboard: <b>Tab</b> cycles hotspots, <b>Enter</b> uses one, <b>1</b>/<b>2</b>
+  picks a pack object, <b>H</b> hints, <b>M</b> sound, <b>R</b> restarts.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
